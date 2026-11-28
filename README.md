@@ -29,6 +29,7 @@ Get the latest version from the [Releases page](https://github.com/code4vx/OffPl
 
 - **Add songs from links**: paste a Spotify or YouTube link and OffPlay downloads the song with its title, artist and cover art. On Android you can also tap **Share → OffPlay** in the Spotify or YouTube app.
 - **Finds the real song**: Spotify songs are matched to the official recording on YouTube Music, skipping instrumentals, sped-up, slowed, karaoke and live versions.
+- **Wrong version?**: if a song still isn't right, pick another version from YouTube after hearing a 30-second preview. Playlists, likes and covers stay the same.
 - **Plays offline**: everything is stored on your device. No account, no internet needed to listen.
 - **Playlists and Liked Songs**: create, rename, reorder and delete playlists, and like songs with the heart.
 - **Spotify-style look**: dark theme, playlist headers coloured from the cover art, mini player and a full Now Playing screen.
@@ -43,7 +44,6 @@ Get the latest version from the [Releases page](https://github.com/code4vx/OffPl
 - **Automatic updates**: OffPlay checks for new versions. On Windows it updates itself with one click; on Android it downloads the update and you tap **Install**.
 
 ## Coming soon
-- "Wrong version?" button to swap a song for a different YouTube match, with 30-second previews
 - Import a whole Spotify playlist or album at once
 - **Discover**: new songs picked for you from your Liked Songs, with 30-second previews and one-tap downloads
 - Synced lyrics in Now Playing
