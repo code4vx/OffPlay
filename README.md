@@ -2,12 +2,26 @@
 OffPlay music player: downloads and updates for Windows and Android.
 Sort of like a developer version of Spotify.
 
+<img width="256" height="256" alt="OffPlay logo" src="https://github.com/user-attachments/assets/69ff0f23-e7e7-46ae-aa0c-ca8f108f48a5" />
+
 It's a recreation of Spotify, but completely free, with no ads and downloaded music.
 Unlike Spotify, you can't discover new songs.
 
 You can download music into OffPlay by either a Spotify or YouTube link.
 It was meant to be a personal app to replace Spotify cus of all their limitations.
 
+### **Windows:**
+ 
+<img width="910" height="477" alt="offplay_screenshot_windows" src="https://github.com/user-attachments/assets/c64acbd9-7aac-4c0f-812a-87d8a1ffd27e" />
+
+---
+
+### **Android (Mobile):**
+ 
+<img width="180" height="400" alt="offplay_screenshot_android" src="https://github.com/user-attachments/assets/131b4d95-4a71-41e1-ad6c-f98df0e07c5d" />
+
+---
+ 
 ## Download
 
 Get the latest version from the [Releases page](https://github.com/code4vx/OffPlay/releases/latest).
