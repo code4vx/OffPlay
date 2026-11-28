@@ -2,26 +2,12 @@
 OffPlay music player: downloads and updates for Windows and Android.
 Sort of like a developer version of Spotify.
 
-<img width="256" height="256" alt="OffPlay logo" src="https://github.com/user-attachments/assets/69ff0f23-e7e7-46ae-aa0c-ca8f108f48a5" />
-
 It's a recreation of Spotify, but completely free, with no ads and downloaded music.
 Unlike Spotify, you can't discover new songs.
 
 You can download music into OffPlay by either a Spotify or YouTube link.
 It was meant to be a personal app to replace Spotify cus of all their limitations.
 
-### **Windows:**
- 
-<img width="910" height="477" alt="offplay_screenshot_windows" src="https://github.com/user-attachments/assets/c64acbd9-7aac-4c0f-812a-87d8a1ffd27e" />
-
----
-
-### **Android (Mobile):**
- 
-<img width="180" height="400" alt="offplay_screenshot_android" src="https://github.com/user-attachments/assets/131b4d95-4a71-41e1-ad6c-f98df0e07c5d" />
-
----
- 
 ## Download
 
 Get the latest version from the [Releases page](https://github.com/code4vx/OffPlay/releases/latest).
@@ -47,17 +33,21 @@ Get the latest version from the [Releases page](https://github.com/code4vx/OffPl
 - **Playlists and Liked Songs**: create, rename, reorder and delete playlists, and like songs with the heart.
 - **Spotify-style look**: dark theme, playlist headers coloured from the cover art, mini player and a full Now Playing screen.
 - **Shuffle and repeat**, plus search across your whole library.
+- **Play next and queue**: line songs up to play before the rest of the playlist, and see or clear your queue.
+- **Sleep timer**: stop the music after 5–60 minutes or at the end of a song, with a gentle fade-out.
+- **Crossfade**: fade smoothly from one song into the next (3–12 seconds).
+- **Taste profile**: exclude songs you don't want future recommendations based on.
 - **Custom covers and names**: change any song's cover image or title.
 - **Lock screen and headphone controls**: play, pause and skip from the notification, lock screen, Windows media keys or Bluetooth headphones.
 - **Discord status** (Windows): shows what you're listening to on your Discord profile.
 - **Automatic updates**: OffPlay checks for new versions. On Windows it updates itself with one click; on Android it downloads the update and you tap **Install**.
 
 ## Coming soon
+- "Wrong version?" button to swap a song for a different YouTube match, with 30-second previews
 - Import a whole Spotify playlist or album at once
-- Sync songs and playlists between your PC and phone
-- "Wrong version?" button to swap a song for a different YouTube match
+- **Discover**: new songs picked for you from your Liked Songs, with 30-second previews and one-tap downloads
 - Synced lyrics in Now Playing
-- Play next, add to queue, sleep timer and crossfade
+- Sync songs and playlists between your PC and phone over Wi-Fi
 
 ## Notes
 - OffPlay is a personal project and isn't affiliated with Spotify or YouTube.
