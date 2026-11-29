@@ -31,6 +31,7 @@ Get the latest version from the [Releases page](https://github.com/code4vx/OffPl
 - **Import playlists and albums**: paste a Spotify playlist or album link and OffPlay builds a matching playlist, skipping songs you already have (up to 100 songs per playlist).
 - **Finds the real song**: Spotify songs are matched to the official recording on YouTube Music, skipping instrumentals, sped-up, slowed, karaoke and live versions.
 - **Wrong version?**: if a song still isn't right, pick another version from YouTube after hearing a 30-second preview. Playlists, likes and covers stay the same.
+- **Discover Weekly**: new songs picked for you from your Liked Songs, in two sections: *From YouTube Music* and *New artists for you* (artists you don't have yet, picked with Deezer's related artists). Preview 30 seconds, then download one or all.
 - **Plays offline**: everything is stored on your device. No account, no internet needed to listen.
 - **Playlists and Liked Songs**: create, rename, reorder and delete playlists, and like songs with the heart.
 - **Spotify-style look**: dark theme, playlist headers coloured from the cover art, mini player and a full Now Playing screen.
@@ -45,7 +46,6 @@ Get the latest version from the [Releases page](https://github.com/code4vx/OffPl
 - **Automatic updates**: OffPlay checks for new versions. On Windows it updates itself with one click; on Android it downloads the update and you tap **Install**.
 
 ## Coming soon
-- **Discover**: new songs picked for you from your Liked Songs, with 30-second previews and one-tap downloads
 - Synced lyrics in Now Playing
 - Sync songs and playlists between your PC and phone over Wi-Fi
 
