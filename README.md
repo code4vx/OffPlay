@@ -33,6 +33,7 @@ Get the latest version from the [Releases page](https://github.com/code4vx/OffPl
 - **Wrong version?**: if a song still isn't right, pick another version from YouTube after hearing a 30-second preview. Playlists, likes and covers stay the same.
 - **Discover Weekly**: new songs picked for you from your Liked Songs, in two sections: *From YouTube Music* and *New artists for you* (artists you don't have yet, picked with Deezer's related artists). Preview 30 seconds, then download one or all.
 - **Synced lyrics**: words that move with the music, with smooth fades. Click a line to jump there, and nudge the timing if a song is out of sync. Lyrics come from LRCLIB and are saved for offline use.
+- **PC and phone sync**: pair once with a 6-digit code, then your songs and playlists sync over your home Wi-Fi. The PC gets everything from the phone; the phone gets the playlists you pick. Nothing is ever deleted.
 - **Plays offline**: everything is stored on your device. No account, no internet needed to listen.
 - **Playlists and Liked Songs**: create, rename, reorder and delete playlists, and like songs with the heart.
 - **Spotify-style look**: dark theme, playlist headers coloured from the cover art, mini player and a full Now Playing screen.
@@ -47,7 +48,7 @@ Get the latest version from the [Releases page](https://github.com/code4vx/OffPl
 - **Automatic updates**: OffPlay checks for new versions. On Windows it updates itself with one click; on Android it downloads the update and you tap **Install**.
 
 ## Coming soon
-- Sync songs and playlists between your PC and phone over Wi-Fi
+More features are on the way. OffPlay updates itself, so you'll get them automatically.
 
 ## Notes
 - OffPlay is a personal project and isn't affiliated with Spotify or YouTube.
