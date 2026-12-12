@@ -53,3 +53,4 @@ More features are on the way. OffPlay updates itself, so you'll get them automat
 ## Notes
 - OffPlay is a personal project and isn't affiliated with Spotify or YouTube.
 - Only download music you have the right to use.
+- If you have Spotify Premium, use that instead so that you still contribute to your artists.
