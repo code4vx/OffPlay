@@ -46,7 +46,7 @@ Get the latest version from the [Releases page](https://github.com/code4vx/OffPl
 - **Custom covers and names**: change any song's cover image or title.
 - **Lock screen and headphone controls**: play, pause and skip from the notification, lock screen, Windows media keys or Bluetooth headphones.
 - **Discord status** (Windows): shows what you're listening to on your Discord profile.
-- **Send feedback**: suggest an idea or report a bug from inside the app (Settings on PC, Library on the phone). Messages include your IP address, only in case of abuse.
+- **Send feedback**: suggest an idea or report a bug from inside the app (Settings on PC, Library on the phone).
 - **Automatic updates**: OffPlay checks for new versions. On Windows it updates itself with one click; on Android it downloads the update and you tap **Install**.
 - **Listening history**: what you play is saved for each year on your own devices, ready for a yearly Wrapped. Genres are looked up in Apple's music search.
 
@@ -56,6 +56,7 @@ Get the latest version from the [Releases page](https://github.com/code4vx/OffPl
 More features are on the way. OffPlay updates itself, so you'll get them automatically.
 
 ## Notes
+- Feedback messages are sent to the developer's server.
 - OffPlay is a personal project and isn't affiliated with Spotify or YouTube.
 - Only download music you have the right to use.
 - If you have Spotify Premium, use that instead so that you still contribute to your artists.
